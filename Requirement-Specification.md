@@ -16,16 +16,16 @@ Features in version `0.1.0`:
 
 Design:
 - Tech Stack:
- - `Programming Language`: `Golang`
- - `Relational Database`: `PostgreSQL`
- - `Text Database`: `MongoDB`
- - `Image Database`: `Imgur`
- - `Web framework`: `Gin`
- - `ORM`: 'GORM'
- - `Scripting Language`: `Python`
- - `Deployment`: `Heroku`
- - `Observability`: `Prometheus` and `Grafana`
- - `Message Queue/ Stream Processor`: `Confluent Kafka`
+  - `Programming Language`: `Golang`
+  - `Relational Database`: `PostgreSQL`
+  - `Text Database`: `MongoDB`
+  - `Image Database`: `Imgur`
+  - `Web framework`: `Gin`
+  - `ORM`: 'GORM'
+  - `Scripting Language`: `Python`
+  - `Deployment`: `Heroku`
+  - `Observability`: `Prometheus` and `Grafana`
+  - `Message Queue/ Stream Processor`: `Confluent Kafka`
 
 
 
